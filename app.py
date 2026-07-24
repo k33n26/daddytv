@@ -82,7 +82,7 @@ def index():
         )
 
     if live_id:
-        stream_url = f"https://dlhd.pk/stream/stream-{live_id}.php"
+        stream_url = f"https://dlhd.st/stream/stream-{live_id}.php"
         headers = {**HEADERS_TV, "referer": f"https://dlhd.pk/watch.php?id={live_id}"}
 
         r1 = SESSION.get(stream_url, headers=headers, timeout=15)
